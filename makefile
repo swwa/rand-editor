@@ -6,8 +6,7 @@
 #
 CC      = gcc
 DFS     = -DUNIXV7 -DTERMCAP -DSYSIII -DNOSOBUF
-#CCF     = -g -O -traditional-cpp
-CCF     = -g -O2
+CCF     = -g -O0 -std=gnu89
 LDF     = -g
 LIBC    = -lc -lbsd
 RANLIB  = ranlib

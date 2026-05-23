@@ -1,2 +1,13 @@
 *.o
+*.a
 *.bak
+.ec1
+.ek1
+.es1
+scratch
+fill/center
+fill/fill
+fill/just
+fill/run
+src/nle
+src/e.r.c
